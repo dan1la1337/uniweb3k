@@ -84,14 +84,14 @@ function Tabs({ tabs, activeTab, onChange }) {
 {tabs.map((tab) => (
   <button
     key={tab.id}
-    className={tab.id === activeTab ? `${styles.tab} ${styles.active}` : styles.tab}
+    className={tab.id === activeTab ? `${styles.tab} ${styles.tabActive}` : styles.tab}
     onClick={() => onChange(tab.id)}
   >
     {tab.label}
   </button>
 ))}
 ```
-Делает кнопку для каждой вкладки. У активной два класса, `tab` и `active`, поэтому она синяя. У остальных только `tab`, они серые. Клик передаёт id вкладки в `App`.
+Делает кнопку для каждой вкладки. У активной два класса, `tab` и `tabActive`, поэтому она синяя. У остальных только `tab`, они серые. Клик передаёт id вкладки в `App`.
 
 ## src/components/Tabs/Tabs.module.css
 
@@ -107,8 +107,8 @@ function Tabs({ tabs, activeTab, onChange }) {
 Неактивная кнопка серая, при наведении чуть темнее.
 
 ```css
-.active,
-.active:hover {
+.tabActive,
+.tabActive:hover {
   background: #1d74d0;
   color: #fff;
 }

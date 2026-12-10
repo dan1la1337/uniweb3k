@@ -41,23 +41,23 @@ const cardStyle = {
 Стили карточки в виде объекта. В JSX свойства CSS пишутся в camelCase: `alignItems` вместо `align-items`.
 
 ```jsx
-<div style={cardStyle}>
+<div className="user-card" style={cardStyle}>
 ```
-Применяет объект стилей через атрибут `style`. Это первый способ стилизации из задания.
+Применяет объект стилей через атрибут `style`. Это первый способ стилизации из задания. Класс `user-card` — имя блока, от него строятся имена остальных классов карточки.
 
 ```jsx
-<img className="avatar" src={avatarUrl} alt={firstName} />
+<img className="user-card__avatar" src={avatarUrl} alt={firstName} />
 ```
-Аватар. Ссылка подставляется из переменной через фигурные скобки. Класс `avatar` делает картинку круглой. Это второй способ стилизации, через `className`.
+Аватар. Ссылка подставляется из переменной через фигурные скобки. Класс `user-card__avatar` делает картинку круглой. Это второй способ стилизации, через `className`.
 
 ```jsx
-<h2>{firstName} {lastName}</h2>
-<p>Возраст: {age}</p>
+<h2 className="user-card__name">{firstName} {lastName}</h2>
+<p className="user-card__age">Возраст: {age}</p>
 ```
 Имя, фамилия и возраст из переменных.
 
 ```jsx
-<p className={age >= 18 ? 'badge badge--adult' : 'badge badge--minor'}>
+<p className={age >= 18 ? 'user-card__badge user-card__badge--adult' : 'user-card__badge user-card__badge--minor'}>
   {age >= 18 ? 'Совершеннолетний' : 'Несовершеннолетний'}
 </p>
 ```
@@ -74,14 +74,14 @@ const todos = [
 Массив дел. У каждого дела есть `id`, текст `text` и признак выполнения `completed`.
 
 ```jsx
-<ul className="todos">
+<ul className="todo-list">
   {todos.map((todo) => (
-    <li key={todo.id} className="todos__item">
+    <li key={todo.id} className="todo-list__item">
 ```
 `map` превращает каждый объект массива в строку списка. `key={todo.id}` даёт каждой строке уникальный ключ.
 
 ```jsx
-<span className={todo.completed ? 'todos__mark todos__mark--done' : 'todos__mark'}>
+<span className={todo.completed ? 'todo-list__mark todo-list__mark--done' : 'todo-list__mark'}>
   {todo.completed ? '✓' : '✕'}
 </span>
 {todo.text}
@@ -96,7 +96,7 @@ function WelcomeBanner({ isMorning }) {
 Компонент получает проп `isMorning`: `true` или `false`.
 
 ```jsx
-<div className={isMorning ? 'banner banner--morning' : 'banner banner--evening'}>
+<div className={isMorning ? 'welcome-banner welcome-banner--morning' : 'welcome-banner welcome-banner--evening'}>
   {isMorning ? '☀️ Доброе утро!' : '🌙 Добрый вечер!'}
 </div>
 ```
@@ -122,10 +122,10 @@ const hour = new Date().getHours()
 До 12 часов передаёт `true`, после — `false`. Баннер сам решает, что показать.
 
 ```jsx
-<h1>Карточка пользователя</h1>
+<h1 className="container__title">Карточка пользователя</h1>
 <UserCard />
 
-<h1>Список дел</h1>
+<h1 className="container__title">Список дел</h1>
 <TodoList />
 ```
 Выводит карточку и список дел под заголовками.
@@ -135,8 +135,12 @@ const hour = new Date().getHours()
 | Классы | За что отвечают |
 |---|---|
 | `.container` | колонка шириной 480px по центру |
-| `.avatar` | круглый аватар 80×80 |
-| `.badge`, `.badge--adult`, `.badge--minor` | плашка возраста: зелёная или красная |
-| `.todos`, `.todos__item` | список дел без точек, каждое дело в белой полоске |
-| `.todos__mark`, `.todos__mark--done` | крестик красный, галочка зелёная |
-| `.banner`, `.banner--morning`, `.banner--evening` | баннер: светлый утром, тёмный вечером |
+| `.container__title` | заголовки разделов страницы |
+| `.user-card__avatar` | круглый аватар 80×80 |
+| `.user-card__name`, `.user-card__age` | имя и возраст |
+| `.user-card__badge`, `.user-card__badge--adult`, `.user-card__badge--minor` | плашка возраста: зелёная или красная |
+| `.todo-list`, `.todo-list__item` | список дел без точек, каждое дело в белой полоске |
+| `.todo-list__mark`, `.todo-list__mark--done` | крестик красный, галочка зелёная |
+| `.welcome-banner`, `.welcome-banner--morning`, `.welcome-banner--evening` | баннер: светлый утром, тёмный вечером |
+
+Имена классов построены по БЭМ: блок называется так же, как компонент (`TodoList` → `todo-list`), элементы через `__`, модификаторы через `--`.

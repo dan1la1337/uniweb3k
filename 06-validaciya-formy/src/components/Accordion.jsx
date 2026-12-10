@@ -9,8 +9,8 @@ function Accordion({ items }) {
   }
 
   return (
-    <div className="box accordion">
-      <h2>Частые вопросы</h2>
+    <div className="card accordion">
+      <h2 className="card__title">Частые вопросы</h2>
       {items.map((item, index) => (
         <AccordionItem
           key={item.title}

@@ -10,14 +10,14 @@ body {
   margin: 40px auto;
 }
 
-.page {
+.card {
   padding: 24px;
   margin-bottom: 20px;
   border-radius: 12px;
   background: #fff;
 }
 
-.page h1 {
+.card__title {
   margin-top: 0;
 }
 

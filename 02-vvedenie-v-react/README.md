@@ -138,7 +138,7 @@ function App() {
 Имя и приветствие.
 
 ```jsx
-<h2 className="card__heading">Умения</h2>
+<h2 className="card__title">Умения</h2>
 <ul className="card__list">
   {skills.map((skill) => (
     <li key={skill}>{skill}</li>
@@ -148,7 +148,7 @@ function App() {
 Заголовок «Умения» и список. `map` проходит по массиву `skills` и для каждого умения делает строку `<li>`. `key` нужен React, чтобы отличать строки друг от друга.
 
 ```jsx
-<h2 className="card__heading">Увлечения</h2>
+<h2 className="card__title">Увлечения</h2>
 <ul className="card__list">
   {hobbies.map((hobby) => (
     <li key={hobby}>{hobby}</li>
@@ -172,7 +172,7 @@ export default App
 ```css
 .card__name { ... }
 .card__greeting { color: #6b7280; ... }
-.card__heading { color: #2563eb; ... }
+.card__title { color: #2563eb; ... }
 .card__list { line-height: 1.7; ... }
 ```
 Крупное имя, серое приветствие, синие заголовки разделов, списки с увеличенным расстоянием между строками.

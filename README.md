@@ -25,3 +25,15 @@ npm run dev
 ```
 
 Открыть адрес, который появится в терминале (обычно http://localhost:5173).
+
+## Имена классов
+
+Работы 1–6 — БЭМ в kebab-case:
+
+- блок называется как компонент: `TodoList` → `todo-list`, `TaskTracker` → `task-tracker`;
+- элемент через `__`: `todo-list__item`;
+- модификатор через `--`: `todo-list__mark--done`;
+- белая панель — `card`, её заголовок — `card__title`; кнопки — `__button` или общий блок `button`;
+- стилей на тегах (`h2`, `button`, `.box h2`) нет, у каждого стилизованного элемента свой класс.
+
+Работа 7 — CSS Modules в camelCase (`cardTitle`, `tabActive`), потому что классы там читаются как `styles.cardTitle`.

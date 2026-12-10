@@ -7,10 +7,10 @@ const todos = [
 
 function TodoList() {
   return (
-    <ul className="todos">
+    <ul className="todo-list">
       {todos.map((todo) => (
-        <li key={todo.id} className="todos__item">
-          <span className={todo.completed ? 'todos__mark todos__mark--done' : 'todos__mark'}>
+        <li key={todo.id} className="todo-list__item">
+          <span className={todo.completed ? 'todo-list__mark todo-list__mark--done' : 'todo-list__mark'}>
             {todo.completed ? '✓' : '✕'}
           </span>
           {todo.text}

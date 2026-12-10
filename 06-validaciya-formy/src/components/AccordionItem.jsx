@@ -1,7 +1,7 @@
 function AccordionItem({ title, children, isOpen, onToggle }) {
   return (
     <div className="accordion__item">
-      <button className="accordion__title" onClick={onToggle}>
+      <button className="accordion__button" onClick={onToggle}>
         {title}
         <span>{isOpen ? '−' : '+'}</span>
       </button>

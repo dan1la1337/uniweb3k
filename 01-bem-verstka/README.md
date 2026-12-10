@@ -90,7 +90,7 @@
 <section class="promo">
   <div class="promo__frame">
     <img class="promo__image" src="img/bbb-splash.jpg" alt="...">
-    <button class="promo__play" type="button" aria-label="Смотреть"></button>
+    <button class="promo__button" type="button" aria-label="Смотреть"></button>
   </div>
   <h1 class="promo__title">Действующие лица: ...</h1>
 </section>
@@ -98,27 +98,27 @@
 Блок `promo` — большая картинка в белой рамке, кнопка «плей» поверх неё и главный заголовок под ней.
 
 ```html
-<section class="cards">
+<section class="characters">
   <article class="card">
     <div class="card__frame">
-      <img class="card__image" src="img/bynny.jpg" alt="Кролик Bunny">
+      <img class="card__image" src="img/bunny1.jpg" alt="Кролик Bunny">
     </div>
     <h2 class="card__title">Кролик Bunny</h2>
     <h3 class="card__subtitle">О кролике</h3>
     <p class="card__text">Работы начались ...</p>
-    <a class="card__more" href="#">Подробнее</a>
+    <a class="card__link" href="#">Подробнее</a>
   </article>
   ...
 ```
-Блок `cards` — ряд из трёх карточек. Каждая `card` это картинка в рамке, заголовок, синий подзаголовок, текст и ссылка «Подробнее». Карточки одинаковые по структуре, меняются только текст и картинка. Это и есть переиспользование блока.
+Блок `characters` — секция персонажей, ряд из трёх карточек. Каждая карточка `card` это картинка в рамке, заголовок, синий подзаголовок, текст и ссылка «Подробнее». Карточки одинаковые по структуре, меняются только текст и картинка. Это и есть переиспользование блока.
 
 ```html
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__column">
-      <h4 class="footer__title">Файлы</h4>
+      <h2 class="footer__title">Файлы</h2>
       <ul class="footer__list">
-        <li><a class="footer__link" href="#">Модели</a></li>
+        <li class="footer__item"><a class="footer__link" href="#">Модели</a></li>
 ```
 Блок `footer` — тёмный подвал из четырёх колонок: «Файлы», «Архивы», «Категории», «Последние записи». В каждой колонке заголовок и список ссылок.
 
@@ -227,8 +227,8 @@
 Картинка заполняет рамку и обрезается по краям без искажения.
 
 ```css
-.promo__play { position: absolute; top: 50%; left: 50%; ... border-radius: 50%; }
-.promo__play::after { border-left: 56px solid ...; border-top/bottom: transparent; }
+.promo__button { position: absolute; top: 50%; left: 50%; ... border-radius: 50%; }
+.promo__button::after { border-left: 56px solid ...; border-top/bottom: transparent; }
 ```
 Полупрозрачный круг по центру картинки. Внутри него треугольник «плей», нарисованный рамками.
 
@@ -238,7 +238,7 @@
 Заголовок «Действующие лица» по центру, большими буквами.
 
 ```css
-.cards {
+.characters {
   display: flex;
   justify-content: space-between;
 }
@@ -262,8 +262,8 @@
 Крупный заголовок, синий подзаголовок с серой линией снизу, серый текст.
 
 ```css
-.card__more { color: #f58220; ... }
-.card__more::after {
+.card__link { color: #f58220; ... }
+.card__link::after {
   border-radius: 50%;
   background: #f58220 url('img/arrow-right.png') no-repeat center / 14px;
 }

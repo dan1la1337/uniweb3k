@@ -52,7 +52,7 @@ function removeTask(id) {
 Удаление: новый массив из всех задач, кроме задачи с этим id.
 
 ```jsx
-function toggleTodo(id) {
+function toggleTask(id) {
   setTasks(
     tasks.map((task) =>
       task.id === id ? { ...task, completed: !task.completed } : task,
@@ -63,20 +63,20 @@ function toggleTodo(id) {
 Отметка о выполнении. Проходит по задачам. У нужной задачи делает копию с обратным значением `completed`, остальные оставляет как есть.
 
 ```jsx
-<form className="tracker__form" onSubmit={addTask}>
+<form className="task-tracker__form" onSubmit={addTask}>
   <input
     value={text}
     onChange={(event) => setText(event.target.value)}
     placeholder="Новая задача"
   />
-  <button type="submit">Добавить</button>
+  <button className="button" type="submit">Добавить</button>
 </form>
 ```
 Поле и кнопка внутри формы. Форма отправляется и по кнопке «Добавить», и по клавише Enter, в обоих случаях вызывается `addTask`. `value` и `onChange` связывают поле с состоянием `text`.
 
 ```jsx
 {tasks.map((task) => (
-  <li key={task.id} className="tracker__item">
+  <li key={task.id} className="task-tracker__item">
 ```
 Выводит каждую задачу строкой списка.
 
@@ -84,25 +84,25 @@ function toggleTodo(id) {
 <input
   type="checkbox"
   checked={task.completed}
-  onChange={() => toggleTodo(task.id)}
+  onChange={() => toggleTask(task.id)}
 />
 ```
-Чекбокс. Галочка стоит, если задача выполнена. Клик вызывает `toggleTodo`.
+Чекбокс. Галочка стоит, если задача выполнена. Клик вызывает `toggleTask`.
 
 ```jsx
-<span className={task.completed ? 'tracker__text tracker__text--done' : 'tracker__text'}>
+<span className={task.completed ? 'task-tracker__text task-tracker__text--done' : 'task-tracker__text'}>
   {task.text}
 </span>
 ```
 Текст задачи. У выполненной задачи текст зелёный и зачёркнутый.
 
 ```jsx
-<button onClick={() => removeTask(task.id)}>Удалить</button>
+<button className="button button--danger" onClick={() => removeTask(task.id)}>Удалить</button>
 ```
 Красная кнопка удаления рядом с задачей.
 
 ```jsx
-{tasks.length === 0 && <p className="tracker__empty">Задач пока нет</p>}
+{tasks.length === 0 && <p className="task-tracker__empty">Задач пока нет</p>}
 ```
 Если задач нет, показывает подсказку.
 
@@ -136,7 +136,7 @@ function next() {
 {lamps.map((lamp) => (
   <div
     key={lamp}
-    className="light__lamp"
+    className="traffic-light__lamp"
     style={{ background: lamp === color ? lamp : '#444' }}
   />
 ))}
@@ -145,7 +145,7 @@ function next() {
 
 ```jsx
 <p>Сейчас горит: {names[color]}</p>
-<button onClick={next}>Дальше</button>
+<button className="button" onClick={next}>Дальше</button>
 ```
 Подпись с текущим цветом и кнопка «Дальше».
 
@@ -163,10 +163,10 @@ function next() {
 
 | Классы | За что отвечают |
 |---|---|
-| `.container`, `.box` | колонка по центру, белые блоки |
-| `button` | синие кнопки |
-| `.tracker__form`, `.tracker__input` | поле ввода растянуто, кнопка справа |
-| `.tracker__item` | строка задачи: чекбокс, текст, кнопка в ряд |
-| `.tracker__item button` | кнопка «Удалить» красная |
-| `.tracker__text--done` | зачёркнутый зелёный текст выполненной задачи |
-| `.light`, `.light__lamp` | чёрный корпус светофора и три круглые лампы |
+| `.container`, `.card`, `.card__title` | колонка по центру, белые блоки и их заголовки |
+| `.button` | синие кнопки |
+| `.task-tracker__form`, `.task-tracker__input` | поле ввода растянуто, кнопка справа |
+| `.task-tracker__item` | строка задачи: чекбокс, текст, кнопка в ряд |
+| `.button--danger` | кнопка «Удалить» красная |
+| `.task-tracker__text--done` | зачёркнутый зелёный текст выполненной задачи |
+| `.traffic-light__lamps`, `.traffic-light__lamp` | чёрный корпус светофора и три круглые лампы |

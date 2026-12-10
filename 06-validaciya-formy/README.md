@@ -128,34 +128,34 @@ setTouched({})
 
 ```jsx
 function showError(name) {
-  return touched[name] && errors[name] ? <p className="form__error">{errors[name]}</p> : null
+  return touched[name] && errors[name] ? <p className="register-form__error">{errors[name]}</p> : null
 }
 ```
 Выводит красный текст ошибки под полем, но только если поле уже тронуто и в нём есть ошибка.
 
 ```jsx
-<form className="box form" onSubmit={handleSubmit} noValidate>
+<form className="card register-form" onSubmit={handleSubmit} noValidate>
 ```
 Форма. `noValidate` отключает встроенные подсказки браузера, работает только наша проверка.
 
 ```jsx
-<label className="form__label">
+<label className="register-form__label">
   Имя
-  <input className="form__input" name="firstName" value={values.firstName} onChange={handleChange} onBlur={handleBlur} />
+  <input className="register-form__input" name="firstName" value={values.firstName} onChange={handleChange} onBlur={handleBlur} />
 </label>
 {showError('firstName')}
 ```
 Поле «Имя». `value` берётся из состояния, `onChange` записывает ввод, `onBlur` отмечает уход из поля. Под полем место для ошибки. Фамилия, Email, Пароль и Сообщение устроены так же. Для сообщения используется `textarea`, для пароля `type="password"`.
 
 ```jsx
-<button className="form__button" type="submit" disabled={Object.keys(errors).length > 0}>
+<button className="register-form__button" type="submit" disabled={Object.keys(errors).length > 0}>
   Зарегистрироваться
 </button>
 ```
 Кнопка неактивна (`disabled`), пока в объекте ошибок есть хотя бы одна ошибка.
 
 ```jsx
-{isSent && <p className="form__success">Спасибо!</p>}
+{isSent && <p className="register-form__success">Спасибо!</p>}
 ```
 После успешной отправки показывает «Спасибо!».
 
@@ -196,7 +196,7 @@ function AccordionItem({ title, children, isOpen, onToggle }) {
 Пункт сам ничего не хранит. Всё получает от родителя через пропсы.
 
 ```jsx
-<button className="accordion__title" onClick={onToggle}>
+<button className="accordion__button" onClick={onToggle}>
   {title}
   <span>{isOpen ? '−' : '+'}</span>
 </button>
@@ -228,9 +228,9 @@ const questions = [
 
 | Классы | За что отвечают |
 |---|---|
-| `.container`, `.box` | колонка по центру, белые блоки |
-| `.form__label`, `.form__input` | подписи и поля на всю ширину |
-| `.form__error` | красный мелкий текст ошибки |
-| `.form__button`, `.form__button:disabled` | синяя кнопка, серая когда неактивна |
-| `.form__success` | зелёная надпись «Спасибо!» |
-| `.accordion__item`, `.accordion__title`, `.accordion__content` | строки аккордеона с линией снизу, заголовок на всю ширину, серый текст |
+| `.container`, `.card`, `.card__title` | колонка по центру, белые блоки и их заголовки |
+| `.register-form__label`, `.register-form__input` | подписи и поля на всю ширину |
+| `.register-form__error` | красный мелкий текст ошибки |
+| `.register-form__button`, `.register-form__button:disabled` | синяя кнопка, серая когда неактивна |
+| `.register-form__success` | зелёная надпись «Спасибо!» |
+| `.accordion__item`, `.accordion__button`, `.accordion__content` | строки аккордеона с линией снизу, кнопка-заголовок на всю ширину, серый текст |

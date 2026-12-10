@@ -131,8 +131,8 @@ export default HomePage
 ```jsx
 function AboutPage() {
   return (
-    <section className="page">
-      <h1>О проекте</h1>
+    <section className="card">
+      <h1 className="card__title">О проекте</h1>
       <p>Учебный проект про структуру папок, импорт и экспорт.</p>
     </section>
   )
@@ -161,5 +161,5 @@ import AboutPage from 'pages/AboutPage'
 | Классы | За что отвечают |
 |---|---|
 | `.container` | колонка шириной 560px по центру |
-| `.page` | белый блок страницы со скруглёнными углами |
+| `.card`, `.card__title` | белый блок страницы со скруглёнными углами и его заголовок |
 | `.button`, `.button:hover` | синяя кнопка, темнеет при наведении |

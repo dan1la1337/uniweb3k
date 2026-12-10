@@ -15,8 +15,8 @@
   background: #e5e7eb;
 }
 
-.active,
-.active:hover {
+.tabActive,
+.tabActive:hover {
   background: #1d74d0;
   color: #fff;
 }

@@ -15,12 +15,12 @@ const cardStyle = {
 
 function UserCard() {
   return (
-    <div style={cardStyle}>
-      <img className="avatar" src={avatarUrl} alt={firstName} />
+    <div className="user-card" style={cardStyle}>
+      <img className="user-card__avatar" src={avatarUrl} alt={firstName} />
       <div>
-        <h2>{firstName} {lastName}</h2>
-        <p>Возраст: {age}</p>
-        <p className={age >= 18 ? 'badge badge--adult' : 'badge badge--minor'}>
+        <h2 className="user-card__name">{firstName} {lastName}</h2>
+        <p className="user-card__age">Возраст: {age}</p>
+        <p className={age >= 18 ? 'user-card__badge user-card__badge--adult' : 'user-card__badge user-card__badge--minor'}>
           {age >= 18 ? 'Совершеннолетний' : 'Несовершеннолетний'}
         </p>
       </div>

@@ -9,10 +9,10 @@ function App() {
     <div className="container">
       <WelcomeBanner isMorning={hour < 12} />
 
-      <h1>Карточка пользователя</h1>
+      <h1 className="container__title">Карточка пользователя</h1>
       <UserCard />
 
-      <h1>Список дел</h1>
+      <h1 className="container__title">Список дел</h1>
       <TodoList />
     </div>
   )

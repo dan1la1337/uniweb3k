@@ -129,7 +129,7 @@
   object-fit: cover;
 }
 
-.promo__play {
+.promo__button {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -142,7 +142,7 @@
   cursor: pointer;
 }
 
-.promo__play::after {
+.promo__button::after {
   content: '';
   position: absolute;
   top: 50%;
@@ -162,7 +162,7 @@
   text-transform: uppercase;
 }
 
-.cards {
+.characters {
   display: flex;
   justify-content: space-between;
 }
@@ -212,7 +212,7 @@
   color: #8a827b;
 }
 
-.card__more {
+.card__link {
   display: inline-flex;
   align-items: center;
   font-family: 'Roboto Condensed', sans-serif;
@@ -223,7 +223,7 @@
   color: #f58220;
 }
 
-.card__more::after {
+.card__link::after {
   content: '';
   width: 28px;
   height: 28px;

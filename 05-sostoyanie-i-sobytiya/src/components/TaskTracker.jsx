@@ -16,7 +16,7 @@ function TaskTracker() {
     setTasks(tasks.filter((task) => task.id !== id))
   }
 
-  function toggleTodo(id) {
+  function toggleTask(id) {
     setTasks(
       tasks.map((task) =>
         task.id === id ? { ...task, completed: !task.completed } : task,
@@ -25,35 +25,35 @@ function TaskTracker() {
   }
 
   return (
-    <div className="box">
-      <h2>Трекер задач</h2>
-      <form className="tracker__form" onSubmit={addTask}>
+    <div className="card task-tracker">
+      <h2 className="card__title">Трекер задач</h2>
+      <form className="task-tracker__form" onSubmit={addTask}>
         <input
-          className="tracker__input"
+          className="task-tracker__input"
           value={text}
           onChange={(event) => setText(event.target.value)}
           placeholder="Новая задача"
         />
-        <button type="submit">Добавить</button>
+        <button className="button" type="submit">Добавить</button>
       </form>
 
-      <ul className="tracker__list">
+      <ul className="task-tracker__list">
         {tasks.map((task) => (
-          <li key={task.id} className="tracker__item">
+          <li key={task.id} className="task-tracker__item">
             <input
               type="checkbox"
               checked={task.completed}
-              onChange={() => toggleTodo(task.id)}
+              onChange={() => toggleTask(task.id)}
             />
-            <span className={task.completed ? 'tracker__text tracker__text--done' : 'tracker__text'}>
+            <span className={task.completed ? 'task-tracker__text task-tracker__text--done' : 'task-tracker__text'}>
               {task.text}
             </span>
-            <button onClick={() => removeTask(task.id)}>Удалить</button>
+            <button className="button button--danger" onClick={() => removeTask(task.id)}>Удалить</button>
           </li>
         ))}
       </ul>
 
-      {tasks.length === 0 && <p className="tracker__empty">Задач пока нет</p>}
+      {tasks.length === 0 && <p className="task-tracker__empty">Задач пока нет</p>}
     </div>
   )
 }

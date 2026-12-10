@@ -1,7 +1,7 @@
 function AboutPage() {
   return (
-    <section className="page">
-      <h1>О проекте</h1>
+    <section className="card">
+      <h1 className="card__title">О проекте</h1>
       <p>Учебный проект про структуру папок, импорт и экспорт.</p>
     </section>
   )

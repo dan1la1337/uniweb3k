@@ -13,19 +13,19 @@ function TrafficLight() {
   }
 
   return (
-    <div className="box">
-      <h2>Светофор</h2>
-      <div className="light">
+    <div className="card traffic-light">
+      <h2 className="card__title">Светофор</h2>
+      <div className="traffic-light__lamps">
         {lamps.map((lamp) => (
           <div
             key={lamp}
-            className="light__lamp"
+            className="traffic-light__lamp"
             style={{ background: lamp === color ? lamp : '#444' }}
           />
         ))}
       </div>
       <p>Сейчас горит: {names[color]}</p>
-      <button onClick={next}>Дальше</button>
+      <button className="button" onClick={next}>Дальше</button>
     </div>
   )
 }

@@ -10,25 +10,25 @@ body {
   margin: 40px auto;
 }
 
-.box {
+.card {
   padding: 24px;
   margin-bottom: 24px;
   border-radius: 12px;
   background: #fff;
 }
 
-.box h2 {
+.card__title {
   margin-top: 0;
 }
 
-.form__label {
+.register-form__label {
   display: block;
   margin-top: 14px;
   font-size: 14px;
   color: #4b5563;
 }
 
-.form__input {
+.register-form__input {
   display: block;
   width: 100%;
   box-sizing: border-box;
@@ -40,13 +40,13 @@ body {
   resize: vertical;
 }
 
-.form__error {
+.register-form__error {
   margin: 4px 0 0;
   font-size: 13px;
   color: #dc2626;
 }
 
-.form__button {
+.register-form__button {
   width: 100%;
   margin-top: 20px;
   padding: 10px;
@@ -58,12 +58,12 @@ body {
   cursor: pointer;
 }
 
-.form__button:disabled {
+.register-form__button:disabled {
   background: #9ca3af;
   cursor: not-allowed;
 }
 
-.form__success {
+.register-form__success {
   margin: 16px 0 0;
   font-size: 18px;
   text-align: center;
@@ -74,7 +74,7 @@ body {
   border-bottom: 1px solid #e5e7eb;
 }
 
-.accordion__title {
+.accordion__button {
   display: flex;
   justify-content: space-between;
   width: 100%;

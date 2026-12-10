@@ -6,7 +6,7 @@ function Tabs({ tabs, activeTab, onChange }) {
       {tabs.map((tab) => (
         <button
           key={tab.id}
-          className={tab.id === activeTab ? `${styles.tab} ${styles.active}` : styles.tab}
+          className={tab.id === activeTab ? `${styles.tab} ${styles.tabActive}` : styles.tab}
           onClick={() => onChange(tab.id)}
         >
           {tab.label}

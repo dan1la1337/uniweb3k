@@ -9,8 +9,8 @@ function HomePage() {
   const [isFull, setIsFull] = useState(false)
 
   return (
-    <section className="page">
-      <h1>Главная</h1>
+    <section className="card">
+      <h1 className="card__title">Главная</h1>
       <p>{isFull ? text : truncateText(text, 60)}</p>
       <Button onClick={() => setIsFull(!isFull)}>
         {isFull ? 'Свернуть' : 'Читать дальше'}

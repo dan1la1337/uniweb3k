@@ -41,48 +41,48 @@ function RegisterForm() {
   }
 
   function showError(name) {
-    return touched[name] && errors[name] ? <p className="form__error">{errors[name]}</p> : null
+    return touched[name] && errors[name] ? <p className="register-form__error">{errors[name]}</p> : null
   }
 
   return (
-    <form className="box form" onSubmit={handleSubmit} noValidate>
-      <h2>Регистрация</h2>
+    <form className="card register-form" onSubmit={handleSubmit} noValidate>
+      <h2 className="card__title">Регистрация</h2>
 
-      <label className="form__label">
+      <label className="register-form__label">
         Имя
-        <input className="form__input" name="firstName" value={values.firstName} onChange={handleChange} onBlur={handleBlur} />
+        <input className="register-form__input" name="firstName" value={values.firstName} onChange={handleChange} onBlur={handleBlur} />
       </label>
       {showError('firstName')}
 
-      <label className="form__label">
+      <label className="register-form__label">
         Фамилия
-        <input className="form__input" name="lastName" value={values.lastName} onChange={handleChange} onBlur={handleBlur} />
+        <input className="register-form__input" name="lastName" value={values.lastName} onChange={handleChange} onBlur={handleBlur} />
       </label>
       {showError('lastName')}
 
-      <label className="form__label">
+      <label className="register-form__label">
         Email
-        <input className="form__input" type="email" name="email" value={values.email} onChange={handleChange} onBlur={handleBlur} />
+        <input className="register-form__input" type="email" name="email" value={values.email} onChange={handleChange} onBlur={handleBlur} />
       </label>
       {showError('email')}
 
-      <label className="form__label">
+      <label className="register-form__label">
         Пароль
-        <input className="form__input" type="password" name="password" value={values.password} onChange={handleChange} onBlur={handleBlur} />
+        <input className="register-form__input" type="password" name="password" value={values.password} onChange={handleChange} onBlur={handleBlur} />
       </label>
       {showError('password')}
 
-      <label className="form__label">
+      <label className="register-form__label">
         Сообщение
-        <textarea className="form__input" name="message" rows="4" value={values.message} onChange={handleChange} onBlur={handleBlur} />
+        <textarea className="register-form__input" name="message" rows="4" value={values.message} onChange={handleChange} onBlur={handleBlur} />
       </label>
       {showError('message')}
 
-      <button className="form__button" type="submit" disabled={Object.keys(errors).length > 0}>
+      <button className="register-form__button" type="submit" disabled={Object.keys(errors).length > 0}>
         Зарегистрироваться
       </button>
 
-      {isSent && <p className="form__success">Спасибо!</p>}
+      {isSent && <p className="register-form__success">Спасибо!</p>}
     </form>
   )
 }

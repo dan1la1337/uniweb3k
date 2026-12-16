@@ -1,0 +1,70 @@
+.car-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+}
+
+.car-card__image {
+  display: block;
+  padding: 16px 16px 0;
+  background: linear-gradient(#f9fafb, #e5e7eb);
+}
+
+.car-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 16px;
+}
+
+.car-card__status {
+  padding: 2px 10px;
+  border-radius: 12px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 13px;
+}
+
+.car-card__status--in-stock {
+  background: #dcfce7;
+  color: var(--color-success);
+}
+
+.car-card__title {
+  margin: 8px 0 4px;
+  font-size: 20px;
+}
+
+.car-card__link {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.car-card__link:hover {
+  color: var(--color-primary);
+}
+
+.car-card__text {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.car-card__price {
+  margin: 12px 0 16px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Кнопки прижаты к низу карточки, чтобы в ряду они стояли на одной линии */
+.car-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  margin-top: auto;
+}

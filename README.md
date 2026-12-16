@@ -11,12 +11,13 @@
 | 5 | [05-sostoyanie-i-sobytiya](05-sostoyanie-i-sobytiya) | Состояние и события: трекер задач, светофор |
 | 6 | [06-validaciya-formy](06-validaciya-formy) | Валидация формы, подъём состояния, аккордеон |
 | 7 | [07-uslovnyj-rendering](07-uslovnyj-rendering) | Условный рендеринг, вкладки, CSS Modules |
+| 8 | [08-kursovaya-avtosalon](08-kursovaya-avtosalon) | Курсовая работа: автосалон с функциями тюнинга (React Router, Context, запросы к API) |
 
 ## Как запустить
 
 Работа 1: открыть `01-bem-verstka/index.html` в браузере.
 
-Работы 2–7 (нужен Node.js LTS):
+Работы 2–8 (нужен Node.js LTS):
 
 ```bash
 cd 02-vvedenie-v-react
@@ -28,7 +29,7 @@ npm run dev
 
 ## Имена классов
 
-Работы 1–6 — БЭМ в kebab-case:
+Работы 1–6 и 8 — БЭМ в kebab-case:
 
 - блок называется как компонент: `TodoList` → `todo-list`, `TaskTracker` → `task-tracker`;
 - элемент через `__`: `todo-list__item`;

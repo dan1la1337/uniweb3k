@@ -1,0 +1,99 @@
+/* Общие стили приложения: переменные, сброс отступов и блоки, которые нужны на всех страницах */
+
+:root {
+  --color-primary: #0f766e;
+  --color-primary-dark: #115e59;
+  --color-primary-light: #ccfbf1;
+  --color-accent: #7c3aed;
+  --color-accent-light: #ede9fe;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+  --color-background: #f3f7f6;
+  --color-surface: #ffffff;
+  --color-border: #d8e3e1;
+  --color-dark: #0b2e2d;
+  --color-danger: #dc2626;
+  --color-danger-light: #fef2f2;
+  --color-success: #15803d;
+  --color-success-light: #f0fdf4;
+  --radius: 18px;
+  --radius-small: 10px;
+  --shadow: 0 6px 20px rgb(11 46 45 / 8%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+/* Ограничивает ширину содержимого и ставит его по центру */
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Страница: заголовок, подзаголовок и содержимое */
+.page {
+  padding: 32px 0 64px;
+}
+
+.page__title {
+  margin: 0 0 8px;
+  font-size: 34px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.page__subtitle {
+  margin: 0 0 24px;
+  color: var(--color-muted);
+}
+
+.page__back {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page__back:hover {
+  text-decoration: underline;
+}
+
+.page--narrow {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .page__title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .page {
+    padding: 20px 0 40px;
+  }
+
+  .page__title {
+    font-size: 24px;
+  }
+}

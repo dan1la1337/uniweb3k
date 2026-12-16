@@ -1,0 +1,60 @@
+.order-card {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+/* Только что оформленный заказ выделен рамкой акцентного цвета */
+.order-card--new {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px var(--color-accent-light);
+}
+
+.order-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-bottom: 14px;
+}
+
+.order-card__title {
+  margin: 0;
+  font-size: 18px;
+}
+
+.order-card__date {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.order-card__status {
+  margin: 0 0 0 auto;
+  padding: 2px 12px;
+  border-radius: 999px;
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.order-card__text {
+  margin: 14px 0 0;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.order-card__total {
+  margin: 8px 0 0;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .order-card__status {
+    margin-left: 0;
+  }
+}

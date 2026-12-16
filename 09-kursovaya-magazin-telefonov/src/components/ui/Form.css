@@ -1,0 +1,12 @@
+.form {
+  display: grid;
+  gap: 4px;
+}
+
+.form__error {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-small);
+  background: var(--color-danger-light);
+  color: var(--color-danger);
+}

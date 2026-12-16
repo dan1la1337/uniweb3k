@@ -1,0 +1,7 @@
+.review-form__success {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border-radius: var(--radius-small);
+  background: var(--color-success-light);
+  color: var(--color-success);
+}

@@ -1,0 +1,133 @@
+.home-page__hero {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 32px;
+  padding: 40px 48px;
+  border-radius: 28px;
+  background: linear-gradient(130deg, #0b2e2d 0%, #0f766e 55%, #6d28d9 100%);
+  color: #fff;
+}
+
+.home-page__intro {
+  min-width: 0;
+}
+
+.home-page__eyebrow {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 15%);
+  font-size: 14px;
+}
+
+.home-page__title {
+  margin: 0 0 14px;
+  font-size: 42px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.home-page__text {
+  margin: 0 0 24px;
+  color: #d5efec;
+  font-size: 17px;
+}
+
+.home-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.home-page__art {
+  position: relative;
+  height: 280px;
+}
+
+/* Два телефона веером: задний повёрнут и сдвинут влево */
+.home-page__phone {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 130px;
+  transform: translateX(-20%) rotate(8deg);
+  filter: drop-shadow(0 16px 24px rgb(0 0 0 / 35%));
+}
+
+.home-page__phone--back {
+  transform: translateX(-90%) rotate(-10deg);
+}
+
+.home-page__section {
+  margin-top: 48px;
+}
+
+.home-page__heading {
+  margin: 0 0 20px;
+  font-size: 26px;
+}
+
+.home-page__advantages {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-page__advantage {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.home-page__number {
+  color: var(--color-accent);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.home-page__advantage-title {
+  margin: 6px 0;
+  font-size: 17px;
+}
+
+.home-page__advantage-text {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 15px;
+}
+
+@media (max-width: 900px) {
+  .home-page__hero {
+    grid-template-columns: 1fr;
+    padding: 32px;
+  }
+
+  .home-page__art {
+    display: none;
+  }
+
+  .home-page__advantages {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-page__hero {
+    padding: 24px 20px;
+    border-radius: var(--radius);
+  }
+
+  .home-page__title {
+    font-size: 28px;
+  }
+
+  .home-page__advantages {
+    grid-template-columns: 1fr;
+  }
+}

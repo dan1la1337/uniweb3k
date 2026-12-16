@@ -1,0 +1,111 @@
+.phone-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition:
+    transform 0.15s,
+    border-color 0.15s;
+}
+
+.phone-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.phone-card__image {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0 12px;
+  background: linear-gradient(160deg, #e6f4f1 0%, #f1ecfd 100%);
+}
+
+.phone-card__image .phone-preview {
+  width: 78px;
+}
+
+.phone-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 14px 18px 18px;
+}
+
+.phone-card__brand {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.phone-card__title {
+  margin: 2px 0 6px;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.phone-card__link {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.phone-card__link:hover {
+  color: var(--color-primary);
+}
+
+.phone-card__specs {
+  margin: 0 0 10px;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.phone-card__colors {
+  display: flex;
+  gap: 6px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.phone-card__swatch {
+  width: 16px;
+  height: 16px;
+  border: 1px solid rgb(15 23 42 / 20%);
+  border-radius: 50%;
+}
+
+.phone-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin-top: auto;
+}
+
+.phone-card__price {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.phone-card__rating {
+  margin: 0;
+  white-space: nowrap;
+  color: #b45309;
+  font-weight: 600;
+}
+
+.phone-card__stock {
+  margin: -4px 0 12px;
+  color: var(--color-danger);
+  font-size: 13px;
+  font-weight: 600;
+}

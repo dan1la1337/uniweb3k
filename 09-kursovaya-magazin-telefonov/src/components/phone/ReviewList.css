@@ -1,0 +1,43 @@
+.review-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.review-list__item {
+  padding: 16px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-surface);
+}
+
+.review-list__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.review-list__name {
+  margin: 0;
+  font-weight: 700;
+}
+
+.review-list__stars {
+  margin: 0;
+  color: #d97706;
+  letter-spacing: 0.1em;
+}
+
+.review-list__text {
+  margin: 6px 0;
+}
+
+.review-list__date {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 13px;
+}

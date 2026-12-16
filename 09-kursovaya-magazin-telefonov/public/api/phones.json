@@ -1,0 +1,504 @@
+[
+  {
+    "id": 1,
+    "brand": "Apple",
+    "model": "iPhone 17 Pro",
+    "year": 2025,
+    "os": "ios",
+    "screen": 6.3,
+    "cpu": "Apple A19 Pro",
+    "camera": 48,
+    "battery": 4252,
+    "rating": 4.8,
+    "colors": [
+      {
+        "id": "orange",
+        "name": "Космический оранжевый",
+        "hex": "#d9733a"
+      },
+      {
+        "id": "blue",
+        "name": "Тёмно-синий",
+        "hex": "#2f3a52"
+      },
+      {
+        "id": "silver",
+        "name": "Серебристый",
+        "hex": "#d9dadc"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 256,
+        "price": 119990
+      },
+      {
+        "gb": 512,
+        "price": 139990
+      },
+      {
+        "gb": 1024,
+        "price": 164990
+      }
+    ],
+    "inStock": true,
+    "description": "Алюминиевый корпус, три камеры по 48 Мп и самый быстрый процессор Apple."
+  },
+  {
+    "id": 2,
+    "brand": "Apple",
+    "model": "iPhone 17",
+    "year": 2025,
+    "os": "ios",
+    "screen": 6.3,
+    "cpu": "Apple A19",
+    "camera": 48,
+    "battery": 3692,
+    "rating": 4.7,
+    "colors": [
+      {
+        "id": "lavender",
+        "name": "Лавандовый",
+        "hex": "#c9b8e6"
+      },
+      {
+        "id": "sage",
+        "name": "Шалфей",
+        "hex": "#b7c6a5"
+      },
+      {
+        "id": "black",
+        "name": "Чёрный",
+        "hex": "#2b2b2d"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 256,
+        "price": 84990
+      },
+      {
+        "gb": 512,
+        "price": 104990
+      }
+    ],
+    "inStock": true,
+    "description": "Экран 120 Гц, двойная камера 48 Мп и 256 ГБ памяти в базовой версии."
+  },
+  {
+    "id": 3,
+    "brand": "Apple",
+    "model": "iPhone 16e",
+    "year": 2025,
+    "os": "ios",
+    "screen": 6.1,
+    "cpu": "Apple A18",
+    "camera": 48,
+    "battery": 4005,
+    "rating": 4.5,
+    "colors": [
+      {
+        "id": "white",
+        "name": "Белый",
+        "hex": "#f1f1f1"
+      },
+      {
+        "id": "black",
+        "name": "Чёрный",
+        "hex": "#1f1f21"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 128,
+        "price": 59990
+      },
+      {
+        "gb": 256,
+        "price": 69990
+      },
+      {
+        "gb": 512,
+        "price": 89990
+      }
+    ],
+    "inStock": true,
+    "description": "Самый доступный iPhone с современным процессором и долгой автономностью."
+  },
+  {
+    "id": 4,
+    "brand": "Samsung",
+    "model": "Galaxy S25 Ultra",
+    "year": 2025,
+    "os": "android",
+    "screen": 6.9,
+    "cpu": "Snapdragon 8 Elite",
+    "camera": 200,
+    "battery": 5000,
+    "rating": 4.8,
+    "colors": [
+      {
+        "id": "silverblue",
+        "name": "Титановый голубой",
+        "hex": "#9fb3c8"
+      },
+      {
+        "id": "black",
+        "name": "Титановый чёрный",
+        "hex": "#3b3b3d"
+      },
+      {
+        "id": "gray",
+        "name": "Титановый серый",
+        "hex": "#8e8b87"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 256,
+        "price": 119990
+      },
+      {
+        "gb": 512,
+        "price": 134990
+      },
+      {
+        "gb": 1024,
+        "price": 159990
+      }
+    ],
+    "inStock": true,
+    "description": "Камера 200 Мп, встроенное перо S Pen и большой экран 6,9 дюйма."
+  },
+  {
+    "id": 5,
+    "brand": "Samsung",
+    "model": "Galaxy S25",
+    "year": 2025,
+    "os": "android",
+    "screen": 6.2,
+    "cpu": "Snapdragon 8 Elite",
+    "camera": 50,
+    "battery": 4000,
+    "rating": 4.6,
+    "colors": [
+      {
+        "id": "icyblue",
+        "name": "Ледяной голубой",
+        "hex": "#bcd3e8"
+      },
+      {
+        "id": "navy",
+        "name": "Тёмно-синий",
+        "hex": "#26314f"
+      },
+      {
+        "id": "mint",
+        "name": "Мятный",
+        "hex": "#c4e3d3"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 128,
+        "price": 74990
+      },
+      {
+        "gb": 256,
+        "price": 79990
+      },
+      {
+        "gb": 512,
+        "price": 89990
+      }
+    ],
+    "inStock": true,
+    "description": "Компактный флагман с ярким экраном и семью годами обновлений."
+  },
+  {
+    "id": 6,
+    "brand": "Samsung",
+    "model": "Galaxy A56",
+    "year": 2025,
+    "os": "android",
+    "screen": 6.7,
+    "cpu": "Exynos 1580",
+    "camera": 50,
+    "battery": 5000,
+    "rating": 4.4,
+    "colors": [
+      {
+        "id": "graphite",
+        "name": "Графитовый",
+        "hex": "#3c3c3e"
+      },
+      {
+        "id": "olive",
+        "name": "Оливковый",
+        "hex": "#8a9a6b"
+      },
+      {
+        "id": "pink",
+        "name": "Розовый",
+        "hex": "#e8c5cf"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 128,
+        "price": 37990
+      },
+      {
+        "gb": 256,
+        "price": 42990
+      }
+    ],
+    "inStock": true,
+    "description": "Защита от воды IP67, большой экран и быстрая зарядка 45 Вт."
+  },
+  {
+    "id": 7,
+    "brand": "Xiaomi",
+    "model": "Xiaomi 15",
+    "year": 2025,
+    "os": "android",
+    "screen": 6.36,
+    "cpu": "Snapdragon 8 Elite",
+    "camera": 50,
+    "battery": 5400,
+    "rating": 4.6,
+    "colors": [
+      {
+        "id": "black",
+        "name": "Чёрный",
+        "hex": "#232325"
+      },
+      {
+        "id": "white",
+        "name": "Белый",
+        "hex": "#efefef"
+      },
+      {
+        "id": "green",
+        "name": "Зелёный",
+        "hex": "#6f8f6a"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 256,
+        "price": 79990
+      },
+      {
+        "gb": 512,
+        "price": 89990
+      }
+    ],
+    "inStock": true,
+    "description": "Компактный корпус, оптика Leica и батарея 5400 мА·ч."
+  },
+  {
+    "id": 8,
+    "brand": "Xiaomi",
+    "model": "Redmi Note 14 Pro",
+    "year": 2025,
+    "os": "android",
+    "screen": 6.67,
+    "cpu": "MediaTek Dimensity 7300 Ultra",
+    "camera": 200,
+    "battery": 5110,
+    "rating": 4.3,
+    "colors": [
+      {
+        "id": "black",
+        "name": "Полночный чёрный",
+        "hex": "#262628"
+      },
+      {
+        "id": "purple",
+        "name": "Фиолетовый",
+        "hex": "#9b7fd4"
+      },
+      {
+        "id": "blue",
+        "name": "Океанский синий",
+        "hex": "#3f78b5"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 128,
+        "price": 27990
+      },
+      {
+        "gb": 256,
+        "price": 31990
+      },
+      {
+        "gb": 512,
+        "price": 36990
+      }
+    ],
+    "inStock": true,
+    "description": "Камера 200 Мп и изогнутый AMOLED-экран по цене среднего класса."
+  },
+  {
+    "id": 9,
+    "brand": "Google",
+    "model": "Pixel 10 Pro",
+    "year": 2025,
+    "os": "android",
+    "screen": 6.3,
+    "cpu": "Google Tensor G5",
+    "camera": 50,
+    "battery": 4870,
+    "rating": 4.7,
+    "colors": [
+      {
+        "id": "obsidian",
+        "name": "Обсидиан",
+        "hex": "#2a2a2c"
+      },
+      {
+        "id": "porcelain",
+        "name": "Фарфоровый",
+        "hex": "#ece6dc"
+      },
+      {
+        "id": "moonstone",
+        "name": "Лунный камень",
+        "hex": "#7d8b99"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 256,
+        "price": 99990
+      },
+      {
+        "gb": 512,
+        "price": 114990
+      }
+    ],
+    "inStock": false,
+    "description": "Лучшая обработка фото, чистый Android и функции ИИ от Google."
+  },
+  {
+    "id": 10,
+    "brand": "Google",
+    "model": "Pixel 9a",
+    "year": 2025,
+    "os": "android",
+    "screen": 6.3,
+    "cpu": "Google Tensor G4",
+    "camera": 48,
+    "battery": 5100,
+    "rating": 4.5,
+    "colors": [
+      {
+        "id": "obsidian",
+        "name": "Обсидиан",
+        "hex": "#2a2a2c"
+      },
+      {
+        "id": "porcelain",
+        "name": "Фарфоровый",
+        "hex": "#ece6dc"
+      },
+      {
+        "id": "iris",
+        "name": "Ирис",
+        "hex": "#8b8fd6"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 128,
+        "price": 44990
+      },
+      {
+        "gb": 256,
+        "price": 52990
+      }
+    ],
+    "inStock": true,
+    "description": "Камера Pixel и семь лет обновлений Android в доступном корпусе."
+  },
+  {
+    "id": 11,
+    "brand": "HONOR",
+    "model": "Magic7 Pro",
+    "year": 2025,
+    "os": "android",
+    "screen": 6.8,
+    "cpu": "Snapdragon 8 Elite",
+    "camera": 50,
+    "battery": 5850,
+    "rating": 4.6,
+    "colors": [
+      {
+        "id": "black",
+        "name": "Чёрный",
+        "hex": "#1d1d1f"
+      },
+      {
+        "id": "gray",
+        "name": "Лунный серый",
+        "hex": "#8c8f94"
+      },
+      {
+        "id": "blue",
+        "name": "Голубой бриз",
+        "hex": "#a7c7d9"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 256,
+        "price": 84990
+      },
+      {
+        "gb": 512,
+        "price": 94990
+      }
+    ],
+    "inStock": true,
+    "description": "Перископ 200 Мп, батарея 5850 мА·ч и защита IP69."
+  },
+  {
+    "id": 12,
+    "brand": "realme",
+    "model": "GT 7 Pro",
+    "year": 2024,
+    "os": "android",
+    "screen": 6.78,
+    "cpu": "Snapdragon 8 Elite",
+    "camera": 50,
+    "battery": 6500,
+    "rating": 4.4,
+    "colors": [
+      {
+        "id": "orange",
+        "name": "Марсианский оранжевый",
+        "hex": "#e0662d"
+      },
+      {
+        "id": "gray",
+        "name": "Галактический серый",
+        "hex": "#5c6066"
+      }
+    ],
+    "memory": [
+      {
+        "gb": 256,
+        "price": 59990
+      },
+      {
+        "gb": 512,
+        "price": 69990
+      }
+    ],
+    "inStock": true,
+    "description": "Самая большая батарея в каталоге и зарядка 120 Вт."
+  }
+]

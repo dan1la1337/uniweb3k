@@ -1,0 +1,30 @@
+.car-page__grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: start;
+  gap: 20px;
+}
+
+.car-page__image {
+  padding: 24px;
+  border-radius: var(--radius);
+  background: linear-gradient(#f9fafb, #d1d5db);
+  box-shadow: var(--shadow);
+}
+
+.car-page__status {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.car-page__price {
+  margin: 4px 0 16px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .car-page__grid {
+    grid-template-columns: 1fr;
+  }
+}

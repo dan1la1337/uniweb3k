@@ -1,0 +1,45 @@
+.tuning-page__grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  align-items: start;
+  gap: 20px;
+}
+
+/* Рисунок и итог остаются на экране, пока пользователь прокручивает список опций */
+.tuning-page__aside {
+  position: sticky;
+  top: 84px;
+  display: grid;
+  gap: 16px;
+}
+
+.tuning-page__image {
+  padding: 16px;
+  border-radius: var(--radius);
+  background: linear-gradient(#f9fafb, #d1d5db);
+  box-shadow: var(--shadow);
+}
+
+/* На узком экране рисунок и итог стоят над списком опций, рисунок закреплён сверху */
+@media (max-width: 900px) {
+  .tuning-page__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tuning-page__aside {
+    position: static;
+    order: -1;
+  }
+
+  .tuning-page__image {
+    position: sticky;
+    top: 72px;
+    z-index: 5;
+  }
+}
+
+.tuning-page__options {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}

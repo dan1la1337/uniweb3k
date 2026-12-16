@@ -1,0 +1,23 @@
+/* Фильтры слева, результаты справа */
+.catalog-page__layout {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  align-items: start;
+  gap: 24px;
+}
+
+.catalog-page__results {
+  min-width: 0;
+}
+
+.catalog-page__count {
+  margin: 0 0 14px;
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .catalog-page__layout {
+    grid-template-columns: 1fr;
+  }
+}

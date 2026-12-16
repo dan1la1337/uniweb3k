@@ -1,0 +1,169 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--color-border);
+  background: rgb(255 255 255 / 95%);
+  backdrop-filter: blur(8px);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 68px;
+}
+
+.header__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-dark);
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.header__logo-icon {
+  width: 34px;
+  height: 34px;
+}
+
+.header__logo-hex {
+  fill: var(--color-primary);
+}
+
+.header__logo-phone {
+  fill: var(--color-accent-light);
+  stroke: var(--color-accent);
+  stroke-width: 1.5;
+}
+
+.header__burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 0 11px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.header__burger-line {
+  display: block;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--color-dark);
+  transition:
+    transform 0.2s,
+    opacity 0.2s;
+}
+
+/* Открытое меню: три полоски превращаются в крестик */
+.header__burger--open .header__burger-line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.header__burger--open .header__burger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.header__burger--open .header__burger-line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.header__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: var(--color-muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.header__link:hover {
+  color: var(--color-primary);
+}
+
+.header__link--active {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.header__login {
+  margin-left: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--color-accent);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.header__login:hover {
+  background: #6d28d9;
+}
+
+.header__badge {
+  min-width: 22px;
+  padding: 0 6px;
+  border-radius: 11px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+}
+
+.header__badge--accent {
+  background: var(--color-accent);
+}
+
+/* На узком экране меню прячется под кнопку-бургер и раскрывается столбиком */
+@media (max-width: 900px) {
+  .header__inner {
+    flex-wrap: wrap;
+  }
+
+  .header__burger {
+    display: flex;
+  }
+
+  .header__nav {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    padding-bottom: 14px;
+  }
+
+  .header__nav--open {
+    display: flex;
+  }
+
+  .header__link {
+    justify-content: space-between;
+    border-radius: var(--radius-small);
+  }
+
+  .header__login {
+    margin: 6px 0 0;
+    border-radius: var(--radius-small);
+    text-align: center;
+  }
+}

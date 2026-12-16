@@ -1,0 +1,30 @@
+.compare-page__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.compare-page__legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.compare-page__marker {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: var(--color-primary-light);
+}
+
+.compare-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}

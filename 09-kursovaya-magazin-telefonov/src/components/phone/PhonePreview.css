@@ -1,0 +1,58 @@
+.phone-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Корпус: заливка приходит из данных, обводка нужна для светлых цветов */
+.phone-preview__body {
+  stroke: rgb(15 23 42 / 22%);
+  stroke-width: 1.5;
+}
+
+.phone-preview__stop-start {
+  stop-color: #134e4a;
+}
+
+.phone-preview__stop-end {
+  stop-color: #5b21b6;
+}
+
+.phone-preview__notch {
+  fill: #020617;
+}
+
+.phone-preview__time {
+  fill: #fff;
+  font-size: 26px;
+  font-weight: 300;
+  text-anchor: middle;
+}
+
+.phone-preview__widget {
+  fill: rgb(255 255 255 / 18%);
+}
+
+/* Подложка камер — полупрозрачная, поэтому всегда чуть темнее корпуса */
+.phone-preview__block {
+  fill: rgb(15 23 42 / 14%);
+  stroke: rgb(15 23 42 / 12%);
+}
+
+.phone-preview__lens {
+  fill: #1e293b;
+  stroke: #64748b;
+  stroke-width: 2.5;
+}
+
+.phone-preview__flash {
+  fill: #fef9c3;
+}
+
+.phone-preview__brand {
+  fill: rgb(15 23 42 / 35%);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-anchor: middle;
+}

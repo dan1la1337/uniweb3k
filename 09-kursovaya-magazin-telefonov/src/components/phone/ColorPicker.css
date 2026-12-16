@@ -1,0 +1,49 @@
+.color-picker {
+  margin-bottom: 18px;
+}
+
+.color-picker__label {
+  margin: 0 0 8px;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.color-picker__value {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.color-picker__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.color-picker__option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.color-picker__option:hover {
+  border-color: var(--color-border);
+}
+
+.color-picker__option--active,
+.color-picker__option--active:hover {
+  border-color: var(--color-accent);
+}
+
+.color-picker__swatch {
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgb(15 23 42 / 20%);
+  border-radius: 50%;
+}

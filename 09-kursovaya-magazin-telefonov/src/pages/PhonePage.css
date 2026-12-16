@@ -1,0 +1,121 @@
+.phone-page__top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 40px;
+}
+
+.phone-page__preview {
+  position: sticky;
+  top: 88px;
+  padding: 36px;
+  border-radius: 28px;
+  background: linear-gradient(160deg, #e6f4f1 0%, #f1ecfd 100%);
+}
+
+.phone-page__info {
+  min-width: 0;
+}
+
+.phone-page__preview .phone-preview {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.phone-page__brand {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.phone-page__rating {
+  margin: 0 0 10px;
+  color: #b45309;
+  font-weight: 600;
+}
+
+.phone-page__description {
+  margin: 0 0 20px;
+  color: var(--color-muted);
+}
+
+.phone-page__price {
+  margin: 0 0 16px;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.phone-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.phone-page__hint,
+.phone-page__notice {
+  margin: 14px 0 0;
+  padding: 10px 14px;
+  border-radius: var(--radius-small);
+  font-size: 15px;
+}
+
+.phone-page__hint {
+  background: var(--color-accent-light);
+}
+
+.phone-page__notice {
+  background: var(--color-success-light);
+  color: var(--color-success);
+}
+
+.phone-page__specs {
+  margin-top: 40px;
+}
+
+.phone-page__reviews {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: start;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.phone-page__review-list {
+  min-width: 0;
+}
+
+.phone-page__heading {
+  margin: 0 0 16px;
+  font-size: 24px;
+}
+
+@media (max-width: 900px) {
+  .phone-page__top,
+  .phone-page__reviews {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .phone-page__preview {
+    position: static;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .phone-page__preview {
+    padding: 16px;
+    border-radius: var(--radius);
+  }
+
+  .phone-page__price {
+    font-size: 26px;
+  }
+}
+
+.phone-page__link {
+  color: inherit;
+  font-weight: 700;
+}

@@ -1,0 +1,48 @@
+.catalog-filters {
+  position: sticky;
+  top: 88px;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+}
+
+.catalog-filters__title {
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+/* Два поля цены в одну строку */
+.catalog-filters__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Кнопка сброса растягивается на всю ширину и в сетке на планшете */
+.catalog-filters__actions {
+  grid-column: 1 / -1;
+  margin-top: 4px;
+}
+
+/* На планшете фильтры стоят над списком в две колонки */
+@media (max-width: 900px) {
+  .catalog-filters {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 16px;
+  }
+
+  .catalog-filters__title {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .catalog-filters {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+}

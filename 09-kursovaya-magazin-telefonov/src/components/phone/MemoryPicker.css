@@ -1,0 +1,49 @@
+.memory-picker {
+  margin-bottom: 20px;
+}
+
+.memory-picker__label {
+  margin: 0 0 8px;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.memory-picker__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.memory-picker__option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 120px;
+  padding: 10px 14px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.memory-picker__option:hover {
+  border-color: var(--color-primary);
+}
+
+.memory-picker__option--active,
+.memory-picker__option--active:hover {
+  border-color: var(--color-accent);
+  background: var(--color-accent-light);
+}
+
+.memory-picker__size {
+  font-weight: 700;
+}
+
+.memory-picker__price {
+  color: var(--color-muted);
+  font-size: 13px;
+}

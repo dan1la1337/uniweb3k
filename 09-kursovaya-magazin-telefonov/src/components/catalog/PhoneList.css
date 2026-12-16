@@ -1,0 +1,19 @@
+.phone-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.phone-list__item {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .phone-list {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+  }
+}

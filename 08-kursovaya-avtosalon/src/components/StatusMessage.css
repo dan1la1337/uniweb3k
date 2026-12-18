@@ -1,0 +1,9 @@
+.status-message {
+  padding: 16px;
+  background: var(--color-white);
+  border-radius: var(--radius);
+}
+
+.status-message--error {
+  color: var(--color-error);
+}

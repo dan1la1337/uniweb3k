@@ -11,7 +11,7 @@
 | 5 | [05-sostoyanie-i-sobytiya](05-sostoyanie-i-sobytiya) | Состояние и события: трекер задач, светофор |
 | 6 | [06-validaciya-formy](06-validaciya-formy) | Валидация формы, подъём состояния, аккордеон |
 | 7 | [07-uslovnyj-rendering](07-uslovnyj-rendering) | Условный рендеринг, вкладки, CSS Modules |
-| 8 | [08-kursovaya-avtosalon](08-kursovaya-avtosalon) | Курсовая работа: автосалон с функциями тюнинга (React Router, Context, запросы к API) |
+| 8 | [08-kursovaya-avtosalon](08-kursovaya-avtosalon) | Курсовая работа: автосалон с тюнингом (две страницы, React Router, форма заявки) |
 | 9 | [09-kursovaya-magazin-telefonov](09-kursovaya-magazin-telefonov) | Курсовая работа: магазин сотовых телефонов (React Router, Context, сравнение моделей) |
 
 ## Как запустить

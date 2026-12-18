@@ -1,45 +1,38 @@
-.tuning-page__grid {
-  display: grid;
-  grid-template-columns: 1fr 380px;
-  align-items: start;
-  gap: 20px;
+.tuning-page__back {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--color-primary);
 }
 
-/* Рисунок и итог остаются на экране, пока пользователь прокручивает список опций */
-.tuning-page__aside {
-  position: sticky;
-  top: 84px;
+.tuning-page__columns {
   display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 16px;
 }
 
-.tuning-page__image {
-  padding: 16px;
+.tuning-page__panel {
+  padding: 20px;
+  background: var(--color-white);
   border-radius: var(--radius);
-  background: linear-gradient(#f9fafb, #d1d5db);
-  box-shadow: var(--shadow);
 }
 
-/* На узком экране рисунок и итог стоят над списком опций, рисунок закреплён сверху */
+.tuning-page__subtitle {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.tuning-page__row {
+  margin: 8px 0;
+}
+
+.tuning-page__total {
+  margin: 12px 0 24px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
 @media (max-width: 900px) {
-  .tuning-page__grid {
+  .tuning-page__columns {
     grid-template-columns: 1fr;
   }
-
-  .tuning-page__aside {
-    position: static;
-    order: -1;
-  }
-
-  .tuning-page__image {
-    position: sticky;
-    top: 72px;
-    z-index: 5;
-  }
-}
-
-.tuning-page__options {
-  display: grid;
-  gap: 16px;
-  min-width: 0;
 }

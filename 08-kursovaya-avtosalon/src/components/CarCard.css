@@ -1,0 +1,37 @@
+.car-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: var(--color-white);
+  border-radius: var(--radius);
+}
+
+.car-card__title {
+  margin: 8px 0 0;
+  font-size: 20px;
+}
+
+.car-card__info {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.car-card__price {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.car-card__button {
+  padding: 10px;
+  text-align: center;
+  color: var(--color-white);
+  text-decoration: none;
+  background: var(--color-primary);
+  border-radius: 8px;
+}
+
+.car-card__button:hover {
+  opacity: 0.85;
+}

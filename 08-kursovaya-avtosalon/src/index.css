@@ -1,85 +1,34 @@
-/* Общие стили приложения: переменные, сброс отступов и блоки, которые нужны на всех страницах */
-
+/* Общие стили: цвета и основа страницы */
 :root {
   --color-primary: #1d4ed8;
-  --color-primary-dark: #1e40af;
-  --color-accent: #f59e0b;
   --color-text: #111827;
   --color-muted: #6b7280;
   --color-background: #f3f4f6;
-  --color-surface: #ffffff;
-  --color-border: #e5e7eb;
-  --color-danger: #dc2626;
+  --color-white: #ffffff;
+  --color-border: #d1d5db;
+  --color-error: #dc2626;
   --color-success: #15803d;
   --radius: 12px;
-  --shadow: 0 1px 3px rgb(17 24 39 / 12%);
 }
 
-*,
-*::before,
-*::after {
+* {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  line-height: 1.5;
-  background: var(--color-background);
   color: var(--color-text);
+  background: var(--color-background);
 }
 
-/* Ограничивает ширину содержимого и ставит его по центру */
-.container {
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
-
-/* Страница: заголовок, подзаголовок и содержимое */
 .page {
-  padding: 32px 0 56px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
 }
 
 .page__title {
-  margin: 0 0 8px;
-  font-size: 32px;
-  line-height: 1.2;
-}
-
-.page__subtitle {
-  margin: 0 0 24px;
-  color: var(--color-muted);
-}
-
-.page__back {
-  display: inline-block;
-  margin-bottom: 16px;
-  color: var(--color-primary);
-  text-decoration: none;
-}
-
-.page__back:hover {
-  text-decoration: underline;
-}
-
-.page--narrow {
-  max-width: 520px;
-  margin: 0 auto;
-}
-
-@media (max-width: 600px) {
-  .container {
-    padding: 0 16px;
-  }
-
-  .page {
-    padding: 20px 0 40px;
-  }
-
-  .page__title {
-    font-size: 24px;
-  }
+  margin: 0 0 20px;
+  font-size: 28px;
 }

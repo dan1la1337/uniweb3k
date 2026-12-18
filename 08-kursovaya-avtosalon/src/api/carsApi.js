@@ -1,26 +1,11 @@
-import { ApiError, request } from './client'
+// Запрос списка автомобилей. Данные лежат в файле public/api/cars.json.
+export async function getCars() {
+  const response = await fetch('/api/cars.json')
 
-// Кэш списка автомобилей: каталог, главная и страница автомобиля используют один ответ сервера
-let carsCache = null
-
-export async function getCars(signal) {
-  if (carsCache) return carsCache
-
-  const cars = await request('/cars.json', { signal })
-  if (!Array.isArray(cars)) {
-    throw new ApiError('Сервер вернул данные в неверном формате.', 200)
+  // fetch не считает ответ 404 или 500 ошибкой, поэтому проверяем статус сами
+  if (!response.ok) {
+    throw new Error(`Сервер ответил с ошибкой ${response.status}`)
   }
 
-  carsCache = cars
-  return cars
-}
-
-export async function getCarById(id, signal) {
-  const cars = await getCars(signal)
-  const car = cars.find((item) => item.id === Number(id))
-
-  if (!car) {
-    throw new ApiError('Автомобиль не найден.', 404)
-  }
-  return car
+  return response.json()
 }

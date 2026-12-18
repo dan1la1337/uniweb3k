@@ -1,0 +1,22 @@
+.tuning-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border);
+  cursor: pointer;
+}
+
+.tuning-option__checkbox {
+  width: 18px;
+  height: 18px;
+}
+
+.tuning-option__name {
+  flex-grow: 1;
+}
+
+.tuning-option__price {
+  font-weight: bold;
+  white-space: nowrap;
+}
